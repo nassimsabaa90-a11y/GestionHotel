@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        body {
+            font-family: sans-serif;
+            padding: 50px;
+        }
+
+        .header {
+            text-align: center;
+            border-bottom: 2px solid #333;
+            margin-bottom: 30px;
+        }
+
+        .content {
+            font-size: 18px;
+            line-height: 2;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <h1>FACTURE - HÔTEL PALACE</h1>
+    </div>
+    <div class="content">
+        <p><strong>Client :</strong> {{ booking.customer_name }}</p>
+        <p><strong>Chambre :</strong> {{ booking.room.number }}</p>
+        <p><strong>Date d'arrivée :</strong> {{ booking.start_date }}</p>
+        <p><strong>Date de départ :</strong> {{ booking.end_date }}</p>
+    </div>
+</body>
+
+</html>
